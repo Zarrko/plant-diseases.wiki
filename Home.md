@@ -1,1 +1,1 @@
-Welcome to the plant-diseases wiki!
+Pages related to Plant Diseases Project. 
