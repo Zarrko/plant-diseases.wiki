@@ -11,6 +11,7 @@ GCP did not abruptly Preempt as was the case in V3.
 # Next Steps
 * **Engineering: Add Postgress DB to the Project.**
 I am thinking of adding Postgress DB to the Model so that we can save Images taken by the app for future processing and analysis. 
+
 * **Model: Level 1.**
 I am not sure if we need a Level 1 Model i.e A Model that classifies (Corn, Tomatoes, and Potatoes) vs None. Something worth discussing with experts. 
 
