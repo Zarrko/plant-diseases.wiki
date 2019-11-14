@@ -23,4 +23,4 @@ I am beginning to think we should target one crop for start i.e Maize, and shift
 I am planning to train a new model which combines common diseases to one category. For Example: Anthracnose Class should encompass all crops affected by Anthracnose. 
 
 
-Refer to model-v3 branch for an overview of train results. 
+Refer to [model-v3 branch](https://github.com/Zarrko/plant-diseases/blob/feat/model-v3/models/Plant_Diseases_Detection.ipynb) for an overview of train results. 
